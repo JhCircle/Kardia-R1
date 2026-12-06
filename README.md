@@ -31,9 +31,9 @@
       <br>
       <div align="center">
         <em>RL-driven reasoning for empathetic dialogue</em><br><br>
-        <img src="assets/poster/kardia_r1.png" alt="Kardia-R1 Poster" width="60%">
+        <img src="assets/Kardia_R1_poster.png" alt="Kardia-R1 Poster" width="60%">
         <br><br>
-        <a href="assets/poster/kardia_r1.png" target="_blank">📄 Download PNG</a>
+        <a href="assets/Kardia_R1_poster.png" target="_blank">📄 Download PNG</a>
       </div>
       <br>
     </details>
@@ -46,9 +46,9 @@
       <br>
       <div align="center">
         <em>Psychology-inspired diffusion with RL for empathetic dialogue</em><br><br>
-        <img src="assets/poster/ReflectDiffu.png" alt="ReflectDiffu Poster" width="60%">
+        <img src="assets/ReflectDiffu_poster.png" alt="ReflectDiffu Poster" width="60%">
         <br><br>
-        <a href="assets/poster/ReflectDiffu.png" target="_blank">📄 Download PNG</a>
+        <a href="assets/ReflectDiffu_poster.png" target="_blank">📄 Download PNG</a>
       </div>
       <br>
     </details>
