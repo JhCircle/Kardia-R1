@@ -264,6 +264,14 @@ If our work is helpful, please cite:
   pages={9230--9240},
   year={2026}
 }
+
+@inproceedings{yuan2025reflectdiffu,
+    title = "ReflectDiffu: Reflect between Emotion-intent Contagion and Mimicry for Empathetic Response Generation via a {RL}-Diffusion Framework",
+    author={Yuan, Jiahao and Di, Zixiang and Cui, Zhiqing and Yang, Guisong and Naseem, Usman},
+    booktitle = "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    pages = "25435--25449",
+    year = "2025"
+}
 ```
 
 ## 🙇 Acknowledgement
